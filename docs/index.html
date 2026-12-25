@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search and copy reusable prompts for system design, applied AI, product, and engineering leadership.">
+  <meta name="color-scheme" content="light dark">
+  <title>PK Prompt Vault</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317362e'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='sans-serif' font-size='24' font-weight='700' fill='%23e4edb8'%3EPK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./prompts.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-bookmark" viewBox="0 0 24 24"><path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16l-6-4-6 4z"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.9 13a8.9 8.9 0 0 1-9.9-9.9 9 9 0 1 0 9.9 9.9z"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="icon-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-5 7-2 2a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0m2-1 2-2a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0" transform="translate(1 0)"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-systems" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="icon-ai" viewBox="0 0 24 24"><path d="M12 2c0 6.7 3.3 10 10 10-6.7 0-10 3.3-10 10 0-6.7-3.3-10-10-10 6.7 0 10-3.3 10-10Z"/></symbol>
+    <symbol id="icon-product" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z"/></symbol>
+    <symbol id="icon-leadership" viewBox="0 0 24 24"><path d="M5 21V4m0 1c5-5 9 4 14 0v10c-5 4-9-5-14 0"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#library">Skip to prompts</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html" aria-label="PK Prompt Vault home">
+        <span class="brand-mark" aria-hidden="true">PK</span>
+        <span>Prompt Vault</span>
+      </a>
+      <div class="header-actions">
+        <button class="saved-toggle" id="saved-toggle" type="button" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use href="#icon-bookmark"/></svg>
+          Saved <span class="saved-count" id="saved-count" aria-hidden="true">0</span>
+        </button>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon" aria-hidden="true"><use href="#icon-moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <h1 id="page-title">Prompt templates for<br class="desktop-break"> <em>engineering &amp; product</em></h1>
+        <p>Reusable prompts for system design, applied AI, product decisions, and engineering leadership.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="art-orbit art-orbit-outer"></div>
+        <div class="art-orbit art-orbit-inner"></div>
+        <div class="art-sheet art-sheet-back"></div>
+        <div class="art-sheet art-sheet-middle"></div>
+        <div class="art-sheet art-sheet-front">
+          <div class="art-sheet-header"><span class="art-braces">{ }</span><span class="art-dot"></span></div>
+          <span class="art-line"></span>
+          <span class="art-line"></span>
+          <span class="art-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="library" id="library" tabindex="-1" aria-label="Prompt library">
+      <div class="library-controls">
+        <div class="search-box" role="search">
+          <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+          <label class="sr-only" for="search">Search titles, tags, or prompt text</label>
+          <input id="search" type="search" placeholder="Search titles, tags, or prompt text…" autocomplete="off" spellcheck="false" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+        <div class="filter-controls">
+          <label class="filter-select">
+            <span class="sr-only">Filter by tag</span>
+            <select id="tag-filter"><option value="">All tags</option></select>
+            <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+          </label>
+          <label class="filter-select">
+            <span class="sr-only">Filter by format</span>
+            <select id="format-filter">
+              <option value="">All formats</option>
+              <option value="Template">Template</option>
+              <option value="Guided">Guided</option>
+            </select>
+            <svg class="icon" aria-hidden="true"><use href="#icon-chevron"/></svg>
+          </label>
+        </div>
+      </div>
+      <div class="category-controls" id="category-controls" role="group" aria-label="Filter by category"></div>
+      <div class="results-heading">
+        <h2 id="results-title">All prompts</h2>
+        <p id="results-count" role="status"></p>
+      </div>
+      <div class="prompt-grid" id="prompt-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <h3 id="empty-title"></h3>
+        <p id="empty-description"></p>
+        <button class="button button-secondary" id="reset-filters" type="button">Clear filters</button>
+      </div>
+      <noscript><p>Enable JavaScript to search and copy prompts.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer shell"><span>PK Prompt Vault</span><a href="#top">Back to top ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <template id="prompt-card-template">
+    <article class="prompt-card">
+      <div class="card-top">
+        <div class="card-category">
+          <span class="category-icon"><svg class="icon" aria-hidden="true"><use/></svg></span>
+          <span class="category-name"></span>
+        </div>
+        <button class="icon-button bookmark-button" type="button" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use href="#icon-bookmark"/></svg>
+        </button>
+      </div>
+      <h3 class="card-title"></h3>
+      <p class="card-description"></p>
+      <div class="card-tags"></div>
+      <div class="card-actions">
+        <button class="open-button" type="button">Open prompt <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+        <button class="button button-secondary copy-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg>Copy</button>
+      </div>
+    </article>
+  </template>
+
+  <dialog class="prompt-dialog" id="prompt-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <p class="dialog-meta" id="dialog-meta"></p>
+      <button class="icon-button dialog-close" id="dialog-close" type="button" aria-label="Close prompt" autofocus>
+        <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description" id="dialog-description"></p>
+    </div>
+    <div class="dialog-body" id="dialog-body">
+      <p class="prompt-hint">Replace the text in square brackets with your own context.</p>
+      <pre class="prompt-text" id="dialog-prompt" tabindex="0" aria-label="Prompt text"></pre>
+    </div>
+    <div class="dialog-footer">
+      <span class="dialog-status" id="dialog-status" role="status"></span>
+      <div class="dialog-actions">
+        <button class="button button-secondary" id="dialog-share" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-link"/></svg>Copy link</button>
+        <button class="button button-primary" id="dialog-copy" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg>Copy prompt</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
